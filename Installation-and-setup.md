@@ -100,8 +100,6 @@ sudo apt-get update
 
 To install the latest version, run:
 
-To install the latest version, run:
-
 ```bash
 sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 ```
