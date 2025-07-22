@@ -4,8 +4,6 @@ The main utility of EML AdminTool is to upload files the players need for their 
 
 # Files Updater
 
-
-
 Files Updater is like a file manager. It allows you to upload files and folders, which will then be downloaded by players' Launchers.
 
 Files Updater enables you to create, upload, rename and delete files and folders. You can also edit some files directly in the browser, which is useful for small changes.
