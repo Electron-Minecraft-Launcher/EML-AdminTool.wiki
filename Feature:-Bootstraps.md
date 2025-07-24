@@ -19,4 +19,4 @@ If you don't want to provide a Bootstrap for a specific platform, you can just u
 > [!NOTE]
 > Bootstrap files are automatically renamed to `<servername>-launcher_<platform(win|mac|lin)-<version(x.y.z).<ext>`.
 
-You can also remove a Bootstrap by clicking the "Remove" button next to the Bootstrap file. This will delete the Bootstrap file from the server, and the Launcher will no longer be able to use it for updates.
+You can also remove a Bootstrap by clicking the trash can button next to the Bootstrap file. This will delete the Bootstrap file from the server, and the Launcher will no longer be able to use it for updates.
