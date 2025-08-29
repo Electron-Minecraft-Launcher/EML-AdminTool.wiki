@@ -318,7 +318,7 @@ sudo certbot renew --dry-run
 
 This command will simulate the renewal process and let you know if there are any issues that need to be addressed.
 
-===
+---
 
 # Install EML AdminTool on Mac or Windows
 
