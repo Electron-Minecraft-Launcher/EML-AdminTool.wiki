@@ -1,4 +1,6 @@
-EML AdminTool requires a VPS with Docker and Docker Compose installed. In this tutorial, we assume you already have a VPS running a **Debian-based** operating system.
+EML AdminTool requires a VPS with Docker and Docker Compose installed. In this tutorial, we assume you already have a VPS running a **Debian-based** operating system. If you want to install EML AdminTool on your local Mac or Windows machine, please see the end of this document.
+
+If you want to install EML AdminTool for development purposes, you can clone the repository and run it locally.
 
 > [!IMPORTANT]
 > We don't provide support for Docker installation and Web server configuration. This guide is only a brief overview of the installation process. If you need help, please refer to the official Docker documentation or your VPS provider's documentation.
@@ -124,13 +126,13 @@ To install EML AdminTool, run the following commands:
 
 ```bash
 # with wget
-wget -qO- https://raw.githubusercontent.com/Electron-Minecraft-Launcher/EML-AdminTool-v2/main/.github/scripts/eml-admintool@2.0.0-beta.2 | bash
+wget -qO- https://raw.githubusercontent.com/Electron-Minecraft-Launcher/EML-AdminTool-v2/main/.github/scripts/eml-admintool@2.0.0-beta.3 | bash
 # with curl
-curl -sSL https://raw.githubusercontent.com/Electron-Minecraft-Launcher/EML-AdminTool-v2/main/.github/scripts/eml-admintool@2.0.0-beta.2 | bash
+curl -sSL https://raw.githubusercontent.com/Electron-Minecraft-Launcher/EML-AdminTool-v2/main/.github/scripts/eml-admintool@2.0.0-beta.3 | bash
 ```
 
 > [!NOTE]
-> The script will install EML AdminTool v2.0.0-beta.2. If you want to install a different version, replace `@2.0.0-beta.2` with the desired version tag.
+> The script will install EML AdminTool v2.0.0-beta.3. If you want to install a different version, replace `@2.0.0-beta.3` with the desired version tag.
 
 EML AdminTool is now available at `http://localhost:3000/` from your VPS or `http://<your-vps-ip-address>:3000/` from any computer. For the moment, we recommend using it only on your local network, as it is not set up and secured with HTTPS yet.
 
@@ -315,3 +317,23 @@ sudo certbot renew --dry-run
 ```
 
 This command will simulate the renewal process and let you know if there are any issues that need to be addressed.
+
+# Install EML AdminTool on Mac or Windows
+
+1. Install [Docker Desktop](https://www.docker.com/products/docker-desktop/).
+
+If you are using Mac:
+
+2. See [EML AdminTool installation](#eml-admintool-installation).
+
+If you are using Windows:
+
+2. Go to [Releases](https://github.com/Electron-Minecraft-Launcher/EML-AdminTool-v2/releases) and download the `docker-compose.prod.yml` asset from the latest release. You have to store it in an empty directory (e.g., `C:\Users\<YourUsername>\.eml\admintool\docker-compose.prod.yml`). Do not delete this file after installation, as it is required to run EML AdminTool.
+
+3. Open a terminal and navigate to the directory where you saved the `docker-compose.prod.yml` file. Run the following command to start EML AdminTool:
+
+```bash
+docker-compose -f docker-compose.prod.yml up -d
+```
+
+You can access EML AdminTool by going to `http://localhost:8080` in your web browser.
