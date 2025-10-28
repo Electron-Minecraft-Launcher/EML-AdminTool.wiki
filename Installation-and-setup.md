@@ -134,7 +134,7 @@ curl -sSL https://raw.githubusercontent.com/Electron-Minecraft-Launcher/EML-Admi
 > [!NOTE]
 > The script will install EML AdminTool v2.0.0-beta.3. If you want to install a different version, replace `@2.0.0-beta.3` with the desired version tag.
 
-EML AdminTool is now available at `http://localhost:3000/` from your VPS or `http://<your-vps-ip-address>:3000/` from any computer. For the moment, we recommend using it only on your local network, as it is not set up and secured with HTTPS yet.
+EML AdminTool is now available at `http://localhost:8080/` from your VPS or `http://<your-vps-ip-address>:8080/` from any computer. For the moment, we recommend using it only on your local network, as it is not set up and secured with HTTPS yet.
 
 > [!WARNING]
 > Currently, EML AdminTool is not secured: anyone who knows the URL can access it and set up the admin account. Make sure to set up EML AdminTool on a private network, or use a firewall to restrict access to it (or at least, configure EML AdminTool very quickly).
